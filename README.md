@@ -1,6 +1,8 @@
 # TIDEGLASS BANNER
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--turn--based--tactics--game-blue)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/xomgenit/tideglass-v4-dec14/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/xomgenit/tideglass-v4-dec14/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![owner](https://img.shields.io/badge/owner-xomgenit-orange)](https://github.com/xomgenit)
 
